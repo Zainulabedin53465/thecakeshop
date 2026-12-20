@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Cake Shop Bakery | Ranchi</title>
+<meta name="description" content="The Cake Shop Bakery, Ranchi. Fresh cakes, pastries and bakery treats. Visit us near Radisson Blu.">
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+body{
+ font-family:Arial,sans-serif;
+ background:#fffaf6;
+ color:#30221e;
+}
+header{
+ background:#fff;
+ padding:18px 8%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ box-shadow:0 2px 15px #00000010;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+.logo{
+ font-size:23px;
+ font-weight:800;
+ color:#a64b55;
+}
+nav a{
+ text-decoration:none;
+ color:#493b37;
+ margin-left:25px;
+ font-size:14px;
+ font-weight:600;
+}
+.hero{
+ min-height:570px;
+ background:linear-gradient(90deg,#291713d9,#29171355),
+ url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1600') center/cover;
+ display:flex;
+ align-items:center;
+ padding:70px 10%;
+ color:white;
+}
+.hero-content{
+ max-width:600px;
+}
+.hero h1{
+ font-size:clamp(40px,7vw,70px);
+ line-height:1.1;
+ margin-bottom:20px;
+}
+.hero p{
+ font-size:17px;
+ line-height:1.8;
+ margin-bottom:30px;
+}
+.btn{
+ display:inline-block;
+ background:#e9a6a0;
+ color:#351e1c;
+ padding:15px 28px;
+ border-radius:30px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-right:10px;
+ transition:.3s;
+}
+.btn:hover{
+ background:#fff;
+ transform:translateY(-3px);
+}
+.btn-outline{
+ border:1px solid white;
+ background:transparent;
+ color:white;
+}
+section{
+ padding:75px 9%;
+}
+.section-title{
+ text-align:center;
+ margin-bottom:40px;
+}
+.section-title h2{
+ font-size:36px;
+ color:#a64b55;
+ margin-bottom:12px;
+}
+.section-title p{
+ color:#806e68;
+}
+.products{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:25px;
+}
+.product{
+ background:white;
+ border-radius:15px;
+ overflow:hidden;
+ box-shadow:0 5px 20px #0000000c;
+ transition:.3s;
+}
+.product:hover{
+ transform:translateY(-7px);
+}
+.product img{
+ width:100%;
+ height:220px;
+ object-fit:cover;
+}
+.product-info{
+ padding:20px;
+ text-align:center;
+}
+.product-info h3{
+ color:#59332f;
+ margin-bottom:10px;
+}
+.product-info p{
+ font-size:14px;
+ color:#89766e;
+ line-height:1.6;
+}
+.about{
+ background:#f8eae4;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:45px;
+ align-items:center;
+}
+.about img{
+ width:100%;
+ border-radius:20px;
+}
+.about h2{
+ font-size:38px;
+ color:#a64b55;
+ margin-bottom:20px;
+}
+.about p{
+ line-height:1.9;
+ color:#6c5750;
+ margin-bottom:20px;
+}
+.info-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+ gap:20px;
+ text-align:center;
+}
+.info-card{
+ background:white;
+ padding:30px 15px;
+ border-radius:15px;
+ box-shadow:0 5px 20px #0000000a;
+}
+.info-card h3{
+ color:#a64b55;
+ margin:12px 0;
+}
+.info-card p{
+ color:#806e68;
+ line-height:1.7;
+ font-size:14px;
+}
+.contact{
+ background:#35221e;
+ color:white;
+ text-align:center;
+}
+.contact h2{
+ font-size:36px;
+ margin-bottom:20px;
+}
+.contact p{
+ line-height:2;
+ color:#e9d6d0;
+}
+.contact .btn{
+ margin-top:25px;
+}
+footer{
+ text-align:center;
+ padding:25px;
+ background:#241713;
+ color:#d8c5be;
+ font-size:13px;
+}
+@media(max-width:650px){
+ header{
+  padding:15px 5%;
+  flex-wrap:wrap;
+  gap:15px;
+ }
+ nav{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+ }
+ nav a{
+  margin:0;
+  font-size:12px;
+ }
+ .hero{
+  min-height:500px;
+  padding:50px 7%;
+ }
+ .about{
+  grid-template-columns:1fr;
+ }
+ section{
+  padding:55px 6%;
+ }
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">The Cake Shop 🍰</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#menu">Our Cakes</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <div class="hero-content">
+  <h1>Life is sweeter with cake.</h1>
+  <p>
+   Welcome to The Cake Shop Bakery.
+   Discover beautiful cakes, delicious pastries
+   and sweet moments in Ranchi.
+  </p>
+  <a href="#menu" class="btn">Explore Cakes</a>
+  <a href="#contact" class="btn btn-outline">Visit Us</a>
+ </div>
+</div>
+
+<section id="menu">
+ <div class="section-title">
+  <h2>Our Sweet Collection</h2>
+  <p>A little sweetness makes every moment special.</p>
+ </div>
+
+ <div class="products">
+  <div class="product">
+   <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate cake">
+   <div class="product-info">
+    <h3>Chocolate Cake</h3>
+    <p>Rich chocolate goodness for every celebration.</p>
+   </div>
+  </div>
+
+  <div class="product">
+   <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="Strawberry dessert">
+   <div class="product-info">
+    <h3>Strawberry Delight</h3>
+    <p>A delicious fruity treat with a creamy finish.</p>
+   </div>
+  </div>
+
+  <div class="product">
+   <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=600" alt="Birthday cake">
+   <div class="product-info">
+    <h3>Celebration Cakes</h3>
+    <p>Make your special occasions memorable.</p>
+   </div>
+  </div>
+
+  <div class="product">
+   <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Donuts">
+   <div class="product-info">
+    <h3>Sweet Treats</h3>
+    <p>Enjoy delightful treats for your sweet cravings.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div>
+  <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900" alt="Fresh bakery">
+ </div>
+ <div>
+  <h2>Made for sweet moments.</h2>
+  <p>
+   Welcome to The Cake Shop Bakery in Ranchi.
+   Whether you're celebrating a birthday, enjoying
+   a family gathering or simply craving something sweet,
+   we're happy to welcome you.
+  </p>
+  <a href="#contact" class="btn">Find Our Bakery</a>
+ </div>
+</section>
+
+<section>
+ <div class="section-title">
+  <h2>Visit Our Bakery</h2>
+  <p>We look forward to welcoming you!</p>
+ </div>
+ <div class="info-grid">
+  <div class="info-card">
+   <div style="font-size:32px">📍</div>
+   <h3>Our Location</h3>
+   <p>Diversion Rd, opposite Radisson Blu, near Kadru, Ranchi, Jharkhand 834001</p>
+  </div>
+  <div class="info-card">
+   <div style="font-size:32px">🕒</div>
+   <h3>Opening Hours</h3>
+   <p>Monday – Sunday<br>9:30 AM – 10:30 PM</p>
+  </div>
+  <div class="info-card">
+   <div style="font-size:32px">📞</div>
+   <h3>Call Us</h3>
+   <p>070611 22203</p>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <h2>Come Say Hello!</h2>
+ <p>
+  The Cake Shop Bakery<br>
+  Diversion Road, Opposite Radisson Blu,<br>
+  Near Kadru, Hindpiri, Ranchi, Jharkhand 834001
+ </p>
+ <a href="tel:07061122203" class="btn">Call Bakery</a>
+ <a href="https://www.google.com/maps/search/?api=1&query=The+Cake+Shop+Bakery+Ranchi" class="btn btn-outline" target="_blank">Get Directions</a>
+ <p style="margin-top:25px">
+  Website: <a href="http://thecakeshopbakery.in/" style="color:#f5b8ad">thecakeshopbakery.in</a>
+ </p>
+</section>
+
+<footer>
+ © 2026 The Cake Shop Bakery. Demo website concept.
+</footer>
+
+</body>
+</html>
